@@ -106,6 +106,6 @@ app.use((err, req, res, next) => {
 });
 
 // Start Express Server 
-app.listen(8080, () => {
-    console.log("Server is listening to port 8080");
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server is listening on port ${PORT}`);
 });
